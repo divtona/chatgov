@@ -6,3 +6,4 @@ chore: light housekeeping @ 2026-12-24T23:30:05+0000
 docs: improve readability @ 2026-12-24T23:30:06+0000
 chore: light housekeeping @ 2026-12-24T23:30:07+0000
 ci: skip empty runs @ 2026-12-18T09:00:07+0000
+docs: expand notes @ 2026-12-18T10:30:14+0000
