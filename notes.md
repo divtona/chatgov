@@ -10,3 +10,4 @@ docs: expand notes @ 2026-12-18T10:30:14+0000
 refactor: dedupe entries @ 2026-12-18T12:00:21+0000
 docs: expand notes @ 2026-12-18T13:30:28+0000
 fix: stray whitespace @ 2026-12-18T15:00:35+0000
+ci: skip empty runs @ 2026-12-18T16:30:42+0000
