@@ -13,3 +13,4 @@ fix: stray whitespace @ 2026-12-18T15:00:35+0000
 ci: skip empty runs @ 2026-12-18T16:30:42+0000
 refactor: reorganize content @ 2026-12-18T18:00:49+0000
 refactor: clean up flow @ 2026-12-18T19:30:56+0000
+docs: polish wording @ 2026-12-18T21:00:03+0000
