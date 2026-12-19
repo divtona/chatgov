@@ -20,3 +20,4 @@ chore: keep notes current @ 2026-12-19T12:00:21+0000
 refactor: streamline layout @ 2026-12-19T13:30:28+0000
 ci: skip empty runs @ 2026-12-19T15:00:35+0000
 chore: daily activity log @ 2026-12-19T16:30:42+0000
+docs: polish wording @ 2026-12-19T18:00:49+0000
