@@ -24,3 +24,4 @@ docs: polish wording @ 2026-12-19T18:00:49+0000
 chore: daily sync @ 2026-12-19T19:30:56+0000
 chore: routine cleanup pass @ 2026-12-19T21:00:03+0000
 refactor: clean up flow @ 2026-12-20T09:00:07+0000
+refactor: flatten structure @ 2026-12-20T11:24:14+0000
