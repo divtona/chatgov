@@ -26,3 +26,4 @@ chore: routine cleanup pass @ 2026-12-19T21:00:03+0000
 refactor: clean up flow @ 2026-12-20T09:00:07+0000
 refactor: flatten structure @ 2026-12-20T11:24:14+0000
 refactor: streamline layout @ 2026-12-20T13:48:21+0000
+docs: touch up prose @ 2026-12-20T16:12:28+0000
