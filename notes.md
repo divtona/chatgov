@@ -42,3 +42,4 @@ chore: log entry @ 2026-12-22T13:30:28+0000
 chore: sweep stale lines @ 2026-12-22T15:00:35+0000
 refactor: reorganize content @ 2026-12-22T16:30:42+0000
 docs: update references @ 2026-12-22T18:00:49+0000
+docs: refresh examples @ 2026-12-22T19:30:56+0000
