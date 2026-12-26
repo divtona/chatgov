@@ -63,3 +63,4 @@ chore: daily checkpoint @ 2026-12-26T23:30:06+0000
 docs: touch up prose @ 2026-12-26T23:30:07+0000
 chore: daily sync @ 2026-12-26T23:30:08+0000
 perf: trim log size @ 2026-12-26T23:30:09+0000
+chore: prune old notes @ 2026-12-26T23:30:10+0000
