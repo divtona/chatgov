@@ -69,3 +69,4 @@ refactor: flatten structure @ 2026-12-27T23:30:02+0000
 chore: tidy up notes @ 2026-12-27T23:30:03+0000
 docs: fix phrasing @ 2026-12-27T23:30:04+0000
 docs: small copy edit @ 2026-12-27T23:30:05+0000
+refactor: simplify section @ 2026-12-27T23:30:06+0000
