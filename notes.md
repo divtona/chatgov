@@ -66,3 +66,4 @@ perf: trim log size @ 2026-12-26T23:30:09+0000
 chore: prune old notes @ 2026-12-26T23:30:10+0000
 docs: small copy edit @ 2026-12-27T23:30:01+0000
 refactor: flatten structure @ 2026-12-27T23:30:02+0000
+chore: tidy up notes @ 2026-12-27T23:30:03+0000
