@@ -72,3 +72,4 @@ docs: small copy edit @ 2026-12-27T23:30:05+0000
 refactor: simplify section @ 2026-12-27T23:30:06+0000
 refactor: tighten wording @ 2026-12-28T23:30:01+0000
 docs: reword intro @ 2026-12-28T23:30:02+0000
+refactor: reorganize content @ 2026-12-28T23:30:03+0000
