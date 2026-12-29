@@ -87,3 +87,4 @@ docs: reword intro @ 2026-12-29T23:30:04+0000
 chore: light housekeeping @ 2026-12-29T23:30:05+0000
 docs: touch up prose @ 2026-12-29T23:30:06+0000
 chore: routine touch-up @ 2026-12-29T23:30:07+0000
+docs: clarify a section @ 2026-12-29T23:30:08+0000
