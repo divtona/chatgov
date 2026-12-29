@@ -84,3 +84,4 @@ docs: adjust formatting @ 2026-12-29T23:30:01+0000
 chore: prune old notes @ 2026-12-29T23:30:02+0000
 docs: clarify a section @ 2026-12-29T23:30:03+0000
 docs: reword intro @ 2026-12-29T23:30:04+0000
+chore: light housekeeping @ 2026-12-29T23:30:05+0000
