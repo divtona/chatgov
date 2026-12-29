@@ -89,3 +89,4 @@ docs: touch up prose @ 2026-12-29T23:30:06+0000
 chore: routine touch-up @ 2026-12-29T23:30:07+0000
 docs: clarify a section @ 2026-12-29T23:30:08+0000
 refactor: flatten structure @ 2026-12-29T23:30:09+0000
+fix: broken list markup @ 2026-12-29T23:30:10+0000
