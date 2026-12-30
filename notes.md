@@ -94,3 +94,4 @@ refactor: minor cleanup @ 2026-12-30T23:30:01+0000
 docs: adjust formatting @ 2026-12-30T23:30:02+0000
 style: normalize headings @ 2026-12-30T23:30:03+0000
 chore: housekeeping @ 2026-12-30T23:30:04+0000
+build: ignore log artifacts @ 2026-12-30T23:30:05+0000
