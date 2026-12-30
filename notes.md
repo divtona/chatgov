@@ -97,3 +97,4 @@ chore: housekeeping @ 2026-12-30T23:30:04+0000
 build: ignore log artifacts @ 2026-12-30T23:30:05+0000
 chore: normalize log format @ 2026-12-30T23:30:06+0000
 docs: log update @ 2026-12-30T23:30:07+0000
+refactor: minor cleanup @ 2026-12-30T23:30:08+0000
