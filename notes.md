@@ -93,3 +93,4 @@ fix: broken list markup @ 2026-12-29T23:30:10+0000
 refactor: minor cleanup @ 2026-12-30T23:30:01+0000
 docs: adjust formatting @ 2026-12-30T23:30:02+0000
 style: normalize headings @ 2026-12-30T23:30:03+0000
+chore: housekeeping @ 2026-12-30T23:30:04+0000
