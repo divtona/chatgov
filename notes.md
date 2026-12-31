@@ -100,3 +100,4 @@ docs: log update @ 2026-12-30T23:30:07+0000
 refactor: minor cleanup @ 2026-12-30T23:30:08+0000
 style: normalize headings @ 2026-12-30T23:30:09+0000
 chore: routine cleanup pass @ 2026-12-31T23:30:01+0000
+refactor: tighten wording @ 2026-12-31T23:30:02+0000
